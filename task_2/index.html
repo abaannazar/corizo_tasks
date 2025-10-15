@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task_2</title>
+    <style>
+        .img{
+            width: 250px;
+            height: auto;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h1{
+            text-align: center;
+        }
+        .lists{
+            display: grid;
+            grid-template-columns: 2fr 2fr;
+            margin: 20px 200px;
+        }
+        .lists div{
+            background-color: lightgrey;
+            margin: 10px;
+            padding: 20px 50px;
+            border-radius: 10px;
+        }
+        table {
+            font-family: arial, sans-serif;
+            border-collapse: collapse;
+            width: 60%;
+            margin: auto;
+            text-align: center;
+        }
+        td, th {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+        tr:nth-child(even) {
+            background-color: #dddddd;
+        }
+        .elements{
+            display: grid;
+            grid-template-columns: 2fr 2fr;
+            margin: 20px 200px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 1  insert image from local folder. -->
+ <img class="img" src="./image.png" alt="hi">
+
+<!-- 2 practice ordered and unoredered list. -->
+ <h1>Lists</h1>
+ <div class="lists">
+    <div>
+        <h3>Ordered List</h3>
+        <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>ReactJS</li>
+            <li>NodeJS</li>
+        </ol>
+    </div>
+
+    <div>
+        <h3>Unordered List</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>ReactJS</li>
+            <li>NodeJS</li>
+        </ul>
+    </div>
+ </div>
+<!-- 3 practice table tag with its attributes. -->
+<h1>Table</h1>
+<table>
+    <tr>
+        <th>Firstname</th>
+        <th>Lastname</th>
+        <th>Age</th>
+    </tr>
+    <tr>
+        <td>Abaan</td>
+        <td>Nazar</td>
+        <td>19</td>
+    </tr>
+    <tr>
+        <td>Mary</td>
+        <td>b</td>
+        <td>50</td>
+    </tr>
+    <tr>
+        <td>July</td>
+        <td>Dooley</td>
+        <td>40</td>
+    </tr>
+</table>
+<!-- 4 write all block-level and inline elements. -->
+<h1>Block-level and Inline elements</h1>
+<div class="elements">
+    <div>
+        <h3>Block-level elements</h3>
+        <p>p</p>
+        <div>div</div>
+        <section>section</section>
+        <article>article</article>
+        <footer>footer</footer>
+        <header>header</header>
+        <navigation>navigation</navigation>
+    </div>
+    <div>
+        <h3>Inline elements</h3>
+        <span>span</span>
+        <a href="#">a</a>
+        <strong>strong</strong>
+        <em>em</em>
+        <code>code</code>
+        <small>small</small>
+        <time>time</time>
+        
+    </div>
+</div>
+
+    
+</body>
+</html>
